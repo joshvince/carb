@@ -1,0 +1,9 @@
+#!/bin/sh
+# Lints the staged Ruby files with RuboCop and blocks the commit on any offense.
+
+files=$(git diff --cached --name-only --diff-filter=ACMR | grep -E '(\.rb|\.rake|\.ru|\.gemspec|\.jbuilder|(^|/)Gemfile|(^|/)Rakefile)$')
+
+[ -z "$files" ] && exit 0
+
+# shellcheck disable=SC2086
+exec bin/rubocop --force-exclusion $files

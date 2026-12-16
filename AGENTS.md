@@ -13,3 +13,7 @@ Run in development on the worktree's `PORT` from `.env`: `bin/rails db:prepare`,
 5. Click "The Question" in the navigation. `/ask` loads.
 
 Fail on any 5xx response or browser console error.
+
+## Linting
+
+The pre-commit hook in `.githooks/pre-commit` runs `bin/rubocop` on the staged Ruby files. Fix what it reports, and never commit with `--no-verify`.
