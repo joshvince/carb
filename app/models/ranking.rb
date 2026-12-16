@@ -1,5 +1,4 @@
 class Ranking < ApplicationRecord
-
   after_create :calculate_totals
 
   def calculate_totals

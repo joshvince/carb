@@ -1,10 +1,9 @@
 class Total < ApplicationRecord
-
-  scope :bread, -> { find_by(carb: 'bread') }
-  scope :noodles, -> { find_by(carb: 'noodles') }
-  scope :pasta, -> { find_by(carb: 'pasta') }
-  scope :potato, -> { find_by(carb: 'potato') }
-  scope :rice, -> { find_by(carb: 'rice') }
+  scope :bread, -> { find_by(carb: "bread") }
+  scope :noodles, -> { find_by(carb: "noodles") }
+  scope :pasta, -> { find_by(carb: "pasta") }
+  scope :potato, -> { find_by(carb: "potato") }
+  scope :rice, -> { find_by(carb: "rice") }
 
   def self.update_from_answer(ranking)
     bread.update_from_answer(ranking, :bread)
@@ -26,7 +25,7 @@ class Total < ApplicationRecord
   end
 
   def score_from_position(position)
-    scores = [5, 4, 3, 2, 1]
+    scores = [ 5, 4, 3, 2, 1 ]
     scores[position - 1]
   end
 end

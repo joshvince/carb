@@ -1,11 +1,11 @@
 module ApplicationHelper
   def corrigan_score_view_data(local_assigns)
     emojis = {
-      bread: '🍞',
-      noodles: '🍜',
-      pasta: '🍝',
-      potato: '🥔',
-      rice: '🍚'
+      bread: "🍞",
+      noodles: "🍜",
+      pasta: "🍝",
+      potato: "🥔",
+      rice: "🍚"
     }
 
     local_assigns.slice(:bread, :noodles, :pasta, :potato, :rice).map do |key, value|
@@ -28,11 +28,11 @@ module ApplicationHelper
 
   def weighted_havoc_ratio_view_data(local_assigns)
     emojis = {
-      bread: '🍞',
-      noodles: '🍜',
-      pasta: '🍝',
-      potato: '🥔',
-      rice: '🍚'
+      bread: "🍞",
+      noodles: "🍜",
+      pasta: "🍝",
+      potato: "🥔",
+      rice: "🍚"
     }
 
     total_votes = local_assigns[:total_answers]
